@@ -4,21 +4,17 @@
     "type": "split",
     "children": [
       {
-        "id": "52ad27d95c339962",
+        "id": "f1ed3f96c78e2ddc",
         "type": "tabs",
         "children": [
           {
-            "id": "71a604f7e42e6acc",
+            "id": "7bb8ea6c55a3bd86",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Azure/Azure Penetration Testing.md",
-                "mode": "source",
-                "source": false
-              },
+              "type": "empty",
+              "state": {},
               "icon": "lucide-file",
-              "title": "Azure Penetration Testing"
+              "title": "Nueva pestaña"
             }
           }
         ]
@@ -80,8 +76,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 200,
-    "collapsed": true
+    "width": 200
   },
   "right": {
     "id": "8bd675d6017789ab",
@@ -174,31 +169,32 @@
       "bases:Crear nueva base": false
     }
   },
-  "active": "71a604f7e42e6acc",
+  "active": "7bb8ea6c55a3bd86",
   "lastOpenFiles": [
-    "Pasted image 20261126201241.png",
-    "Pasted image 20261126200513.png",
-    "Pasted image 20261126182206.png",
-    "Pasted image 20261126180251.png",
-    "Pasted image 20261126174541.png",
+    "Imagenes/Pasted image 20261204084832.png",
+    "Imagenes/Pasted image 20261204084903.png",
+    "BSCP/02.- OS Command Injection/000. OS Command Injection.md",
+    "BSCP/02.- OS Command Injection/005. LAB - Blind OS command injection with out-of-band data exfiltration.md",
+    "BSCP/02.- OS Command Injection/004. LAB - Blind OS command injection with out-of-band interaction.md",
+    "BSCP/02.- OS Command Injection/003. LAB - Blind OS command injection with output redirection.md",
+    "Imagenes/Pasted image 20261126201241.png",
+    "Azure/Azure Penetration Testing.md",
+    "Imagenes/Pasted image 20261126200513.png",
+    "Imagenes/Pasted image 20261126182206.png",
+    "Imagenes/Pasted image 20261126180251.png",
+    "Imagenes/Pasted image 20261126174541.png",
     "Imagenes/Pasted image 20261126170237.png",
     "08.- IDRICA/04.- LeakDetection.md",
-    "Azure/Azure Penetration Testing.md",
     "Imagenes/Pasted image 20261119100705.png",
     "08.- IDRICA/02.- Tasas.md",
     "Azure",
     "08.- IDRICA/03.- OficinaVirtual + API.md",
     "08.- IDRICA/01.- BillingOne ERP 4.0.0.md",
     "08.- IDRICA/00.- interfase-contable v2.0.6.md",
-    "BSCP/02.- OS Command Injection/000. OS Command Injection.md",
-    "BSCP/02.- OS Command Injection/003. LAB - Blind OS command injection with output redirection.md",
     "Imagenes/Pasted image 20261117172317.png",
     "AZ-900/AZ-900.md",
     "CGCOM.md",
     "AZ-900",
-    "Imagenes/Pasted image 20261112173712.png",
-    "Imagenes/Pasted image 20261112173501.png",
-    "Imagenes/Pasted image 20261112173332.png",
     "BSCP/02.- OS Command Injection/002. LAB - Blind OS command injection with time delays.md",
     "BSCP/02.- OS Command Injection/001. LAB - OS command injection, simple case.md",
     "BSCP/01.- SQL Injection/000. SQL Injection.md",
@@ -213,8 +209,6 @@
     "BSCP/01.- SQL Injection/013. LAB - Visible error-based SQL injection.md",
     "BSCP/01.- SQL Injection/012. LAB - Blind SQL injection with conditional errors.md",
     "BSCP/01.- SQL Injection/011. LAB - Blind SQL injection with conditional responses.md",
-    "BSCP/01.- SQL Injection/010. LAB - SQL injection UNION attack, retrieving multiple values in a single column.md",
-    "BSCP/01.- SQL Injection/009. LAB - SQL injection UNION attack, retrieving data from other tables.md",
     "BSCP/01.- SQL Injection",
     "BSCP/00.- Information Disclosure",
     "08.- IDRICA",
