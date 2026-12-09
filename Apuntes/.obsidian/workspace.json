@@ -11,10 +11,14 @@
             "id": "7bb8ea6c55a3bd86",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "BSCP/03.- Path Traversa/000. Path Traversal.md",
+                "mode": "source",
+                "source": false
+              },
               "icon": "lucide-file",
-              "title": "Nueva pestaña"
+              "title": "000. Path Traversal"
             }
           }
         ]
@@ -171,6 +175,9 @@
   },
   "active": "7bb8ea6c55a3bd86",
   "lastOpenFiles": [
+    "BSCP/00.- Information Disclosure/000. Information Disclosure.md",
+    "BSCP/03.- Path Traversa/000. Path Traversal.md",
+    "BSCP/03.- Path Traversa",
     "Imagenes/Pasted image 20261204084832.png",
     "Imagenes/Pasted image 20261204084903.png",
     "BSCP/02.- OS Command Injection/000. OS Command Injection.md",
@@ -208,13 +215,11 @@
     "BSCP/01.- SQL Injection/014. LAB - Blind SQL injection with time delays and information retrieval.md",
     "BSCP/01.- SQL Injection/013. LAB - Visible error-based SQL injection.md",
     "BSCP/01.- SQL Injection/012. LAB - Blind SQL injection with conditional errors.md",
-    "BSCP/01.- SQL Injection/011. LAB - Blind SQL injection with conditional responses.md",
     "BSCP/01.- SQL Injection",
     "BSCP/00.- Information Disclosure",
     "08.- IDRICA",
     "CEH/00. Introduction",
     "CEH",
-    "Sin título.base",
-    "CPTS/Machines"
+    "Sin título.base"
   ]
 }
