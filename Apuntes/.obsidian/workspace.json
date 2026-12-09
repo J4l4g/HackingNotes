@@ -34,9 +34,23 @@
               "icon": "lucide-file",
               "title": "002. LAB - File path traversal, traversal sequences blocked with absolute path bypass"
             }
+          },
+          {
+            "id": "0440eba6de19076f",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "BSCP/03.- Path Traversa/003. LAB - File path traversal, traversal sequences stripped non-recursively.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "003. LAB - File path traversal, traversal sequences stripped non-recursively"
+            }
           }
         ],
-        "currentTab": 1
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -188,10 +202,17 @@
       "bases:Crear nueva base": false
     }
   },
-  "active": "a7674b505222b101",
+  "active": "0440eba6de19076f",
   "lastOpenFiles": [
-    "BSCP/03.- Path Traversa/000. Path Traversal.md",
+    "Pasted image 20261209173436.png",
+    "Pasted image 20261209173407.png",
+    "Pasted image 20261209173144.png",
     "BSCP/03.- Path Traversa/002. LAB - File path traversal, traversal sequences blocked with absolute path bypass.md",
+    "BSCP/03.- Path Traversa/003. LAB - File path traversal, traversal sequences stripped non-recursively.md",
+    "Pasted image 20261209172915.png",
+    "Pasted image 20261209172807.png",
+    "Pasted image 20261209172707.png",
+    "BSCP/03.- Path Traversa/000. Path Traversal.md",
     "Imagenes/Pasted image 20261209171334.png",
     "BSCP/03.- Path Traversa/001. LAB - File path traversal, simple case.md",
     "Imagenes/Pasted image 20261209170925.png",
@@ -205,11 +226,6 @@
     "BSCP/02.- OS Command Injection/003. LAB - Blind OS command injection with output redirection.md",
     "Imagenes/Pasted image 20261126201241.png",
     "Azure/Azure Penetration Testing.md",
-    "Imagenes/Pasted image 20261126200513.png",
-    "Imagenes/Pasted image 20261126182206.png",
-    "Imagenes/Pasted image 20261126180251.png",
-    "Imagenes/Pasted image 20261126174541.png",
-    "Imagenes/Pasted image 20261126170237.png",
     "08.- IDRICA/04.- LeakDetection.md",
     "08.- IDRICA/02.- Tasas.md",
     "Azure",
@@ -228,8 +244,6 @@
     "BSCP/01.- SQL Injection/001. LAB - SQL injection vulnerability in WHERE clause allowing retrieval of hidden data.md",
     "BSCP/01.- SQL Injection/017. LAB - SQL injection with filter bypass via XML encoding.md",
     "BSCP/01.- SQL Injection/016. LAB - Blind SQL injection with out-of-band data exfiltration.md",
-    "BSCP/01.- SQL Injection/015. LAB - Blind SQL injection with out-of-band interaction.md",
-    "BSCP/01.- SQL Injection/014. LAB - Blind SQL injection with time delays and information retrieval.md",
     "BSCP/01.- SQL Injection",
     "BSCP/00.- Information Disclosure",
     "08.- IDRICA",
