@@ -20,8 +20,37 @@
               "icon": "lucide-file",
               "title": "000. XXE"
             }
+          },
+          {
+            "id": "3c601891c81f02cb",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "BSCP/04.- XXE/005. LAB - Exploiting blind XXE to exfiltrate data using a malicious external DTD.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "005. LAB - Exploiting blind XXE to exfiltrate data using a malicious external DTD"
+            }
+          },
+          {
+            "id": "3b776be72a29da11",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "BSCP/04.- XXE/004. LAB - Blind XXE with out-of-band interaction via XML parameter entities.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "004. LAB - Blind XXE with out-of-band interaction via XML parameter entities"
+            }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -173,12 +202,14 @@
       "bases:Crear nueva base": false
     }
   },
-  "active": "d58e0b588a1ea942",
+  "active": "3c601891c81f02cb",
   "lastOpenFiles": [
-    "Imagenes/Pasted image 20261210213557.png",
+    "Pasted image 20261210220558.png",
     "BSCP/04.- XXE/004. LAB - Blind XXE with out-of-band interaction via XML parameter entities.md",
-    "Imagenes/Pasted image 20261210213525.png",
+    "BSCP/04.- XXE/005. LAB - Exploiting blind XXE to exfiltrate data using a malicious external DTD.md",
     "BSCP/04.- XXE/000. XXE.md",
+    "Imagenes/Pasted image 20261210213557.png",
+    "Imagenes/Pasted image 20261210213525.png",
     "Imagenes/Pasted image 20261210213211.png",
     "Imagenes/Pasted image 20261210213047.png",
     "Imagenes/Pasted image 20261210212921.png",
@@ -212,7 +243,6 @@
     "08.- IDRICA/01.- BillingOne ERP 4.0.0.md",
     "08.- IDRICA/00.- interfase-contable v2.0.6.md",
     "AZ-900/AZ-900.md",
-    "CGCOM.md",
     "AZ-900",
     "BSCP/02.- OS Command Injection",
     "BSCP/01.- SQL Injection",
