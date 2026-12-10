@@ -22,6 +22,20 @@
             }
           },
           {
+            "id": "c251d124b5309dda",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "BSCP/04.- XXE/002. LAB - Exploiting XXE to perform SSRF attacks.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "002. LAB - Exploiting XXE to perform SSRF attacks"
+            }
+          },
+          {
             "id": "d973b0fd7b9f4a9b",
             "type": "leaf",
             "state": {
@@ -35,7 +49,8 @@
               "title": "001. LAB - Exploiting XXE using external entities to retrieve files"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -187,11 +202,12 @@
       "bases:Crear nueva base": false
     }
   },
-  "active": "ecdcae3ea53bf82d",
+  "active": "c251d124b5309dda",
   "lastOpenFiles": [
+    "BSCP/04.- XXE/000. XXE.md",
+    "BSCP/04.- XXE/002. LAB - Exploiting XXE to perform SSRF attacks.md",
     "BSCP/04.- XXE/001. LAB - Exploiting XXE using external entities to retrieve files.md",
     "Pasted image 20261210202624.png",
-    "BSCP/04.- XXE/000. XXE.md",
     "BSCP/03.- Path Traversa/005. LAB - File path traversal, validation of start of path.md",
     "BSCP/03.- Path Traversa/006. LAB - File path traversal, validation of file extension with null byte bypass.md",
     "BSCP/03.- Path Traversa/000. Path Traversal.md",
