@@ -4,11 +4,11 @@
     "type": "split",
     "children": [
       {
-        "id": "f1ed3f96c78e2ddc",
+        "id": "fd3bcc9320dd18d9",
         "type": "tabs",
         "children": [
           {
-            "id": "ecdcae3ea53bf82d",
+            "id": "d58e0b588a1ea942",
             "type": "leaf",
             "state": {
               "type": "markdown",
@@ -20,23 +20,8 @@
               "icon": "lucide-file",
               "title": "000. XXE"
             }
-          },
-          {
-            "id": "c251d124b5309dda",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "BSCP/04.- XXE/002. LAB - Exploiting XXE to perform SSRF attacks.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "002. LAB - Exploiting XXE to perform SSRF attacks"
-            }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -188,26 +173,26 @@
       "bases:Crear nueva base": false
     }
   },
-  "active": "c251d124b5309dda",
+  "active": "d58e0b588a1ea942",
   "lastOpenFiles": [
+    "Imagenes/Pasted image 20261210205531.png",
     "BSCP/04.- XXE/000. XXE.md",
     "BSCP/04.- XXE/002. LAB - Exploiting XXE to perform SSRF attacks.md",
-    "Pasted image 20261210204138.png",
+    "Imagenes/Pasted image 20261210205438.png",
+    "Imagenes/Pasted image 20261210205340.png",
+    "Imagenes/Pasted image 20261210205305.png",
+    "Imagenes/Pasted image 20261210205221.png",
+    "Imagenes/Pasted image 20261210205118.png",
+    "Imagenes/Pasted image 20261210204138.png",
     "BSCP/04.- XXE/001. LAB - Exploiting XXE using external entities to retrieve files.md",
-    "Pasted image 20261210202624.png",
+    "Imagenes/Pasted image 20261210202624.png",
     "BSCP/03.- Path Traversa/005. LAB - File path traversal, validation of start of path.md",
     "BSCP/03.- Path Traversa/006. LAB - File path traversal, validation of file extension with null byte bypass.md",
     "BSCP/03.- Path Traversa/000. Path Traversal.md",
-    "Pasted image 20261210202309.png",
+    "Imagenes/Pasted image 20261210202309.png",
     "BSCP/04.- XXE",
-    "Pasted image 20261209203719.png",
-    "Pasted image 20261209203510.png",
+    "Imagenes/Pasted image 20261209203719.png",
     "BSCP/03.- Path Traversa/004. LAB - File path traversal, traversal sequences stripped with superfluous URL-decode.md",
-    "Pasted image 20261209203053.png",
-    "Pasted image 20261209202929.png",
-    "Imagenes/Pasted image 20261209201955.png",
-    "Imagenes/Pasted image 20261209201533.png",
-    "Imagenes/Pasted image 20261209201443.png",
     "BSCP/03.- Path Traversa/002. LAB - File path traversal, traversal sequences blocked with absolute path bypass.md",
     "BSCP/03.- Path Traversa/003. LAB - File path traversal, traversal sequences stripped non-recursively.md",
     "BSCP/03.- Path Traversa/001. LAB - File path traversal, simple case.md",
