@@ -27,12 +27,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "BSCP/04.- XXE/Sin título.md",
+                "file": "BSCP/04.- XXE/006. LAB - Exploiting blind XXE to retrieve data via error messages.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Sin título"
+              "title": "006. LAB - Exploiting blind XXE to retrieve data via error messages"
             }
           }
         ],
@@ -190,8 +190,9 @@
   },
   "active": "12c6be7b521268ed",
   "lastOpenFiles": [
+    "Pasted image 20261214170549.png",
     "BSCP/04.- XXE/000. XXE.md",
-    "BSCP/04.- XXE/Sin título.md",
+    "BSCP/04.- XXE/006. LAB - Exploiting blind XXE to retrieve data via error messages.md",
     "CRTP/Laboratorios/Laboratorio 01.md",
     "Windows Active Directory/03.- Explotation/Abussing Domain Trusts/Abusing Domain Trusts - Windows.md",
     "07.- Maquinas/HackTheBox/Windows/Easy/Active (Easy).md",
@@ -226,7 +227,6 @@
     "BSCP/03.- Path Traversa/004. LAB - File path traversal, traversal sequences stripped with superfluous URL-decode.md",
     "BSCP/03.- Path Traversa/002. LAB - File path traversal, traversal sequences blocked with absolute path bypass.md",
     "BSCP/03.- Path Traversa/003. LAB - File path traversal, traversal sequences stripped non-recursively.md",
-    "BSCP/03.- Path Traversa/001. LAB - File path traversal, simple case.md",
     "BSCP/03.- Path Traversa",
     "Azure",
     "AZ-900",
