@@ -27,12 +27,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "BSCP/04.- XXE/002. LAB - Exploiting XXE to perform SSRF attacks.md",
+                "file": "BSCP/04.- XXE/007. LAB - Exploiting XXE to retrieve data by repurposing a local DTD.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "002. LAB - Exploiting XXE to perform SSRF attacks"
+              "title": "007. LAB - Exploiting XXE to retrieve data by repurposing a local DTD"
             }
           }
         ],
@@ -190,9 +190,11 @@
   },
   "active": "f49fa28d85e62911",
   "lastOpenFiles": [
+    "Pasted image 20261214211752.png",
+    "BSCP/04.- XXE/002. LAB - Exploiting XXE to perform SSRF attacks.md",
+    "BSCP/04.- XXE/000. XXE.md",
     "BSCP/04.- XXE/001. LAB - Exploiting XXE using external entities to retrieve files.md",
     "BSCP/04.- XXE/007. LAB - Exploiting XXE to retrieve data by repurposing a local DTD.md",
-    "BSCP/04.- XXE/000. XXE.md",
     "Imagenes/Pasted image 20261214171118.png",
     "BSCP/04.- XXE/006. LAB - Exploiting blind XXE to retrieve data via error messages.md",
     "Imagenes/Pasted image 20261214171041.png",
@@ -219,14 +221,12 @@
     "Imagenes/Pasted image 20261210221152.png",
     "Imagenes/Pasted image 20261210220558.png",
     "BSCP/04.- XXE/003. LAB - Blind XXE with out-of-band interaction.md",
-    "BSCP/04.- XXE/002. LAB - Exploiting XXE to perform SSRF attacks.md",
     "BSCP/03.- Path Traversa/005. LAB - File path traversal, validation of start of path.md",
     "BSCP/03.- Path Traversa/006. LAB - File path traversal, validation of file extension with null byte bypass.md",
     "BSCP/03.- Path Traversa/000. Path Traversal.md",
     "BSCP/04.- XXE",
     "BSCP/03.- Path Traversa/004. LAB - File path traversal, traversal sequences stripped with superfluous URL-decode.md",
     "BSCP/03.- Path Traversa/002. LAB - File path traversal, traversal sequences blocked with absolute path bypass.md",
-    "BSCP/03.- Path Traversa/003. LAB - File path traversal, traversal sequences stripped non-recursively.md",
     "BSCP/03.- Path Traversa",
     "Azure",
     "AZ-900",
