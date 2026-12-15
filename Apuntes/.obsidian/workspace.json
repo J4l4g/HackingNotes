@@ -20,8 +20,23 @@
               "icon": "lucide-file",
               "title": "000. File Upload"
             }
+          },
+          {
+            "id": "0d8ceefddb70d686",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "BSCP/05.- File Upload/002. LAB - Web shell upload via Content-Type restriction bypass.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "002. LAB - Web shell upload via Content-Type restriction bypass"
+            }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -173,10 +188,11 @@
       "bases:Crear nueva base": false
     }
   },
-  "active": "ab5525d9c2f5ff9c",
+  "active": "0d8ceefddb70d686",
   "lastOpenFiles": [
-    "BSCP/05.- File Upload/001. LAB - Remote code execution via web shell upload.md",
     "BSCP/05.- File Upload/000. File Upload.md",
+    "BSCP/05.- File Upload/002. LAB - Web shell upload via Content-Type restriction bypass.md",
+    "BSCP/05.- File Upload/001. LAB - Remote code execution via web shell upload.md",
     "BSCP/04.- XXE/009. LAB - Exploiting XXE via image file upload.md",
     "BSCP/04.- XXE/000. XXE.md",
     "BSCP/05.- File Upload",
@@ -211,7 +227,6 @@
     "BSCP/04.- XXE/005. LAB - Exploiting blind XXE to exfiltrate data using a malicious external DTD.md",
     "BSCP/04.- XXE/004. LAB - Blind XXE with out-of-band interaction via XML parameter entities.md",
     "BSCP/04.- XXE/003. LAB - Blind XXE with out-of-band interaction.md",
-    "BSCP/03.- Path Traversal/005. LAB - File path traversal, validation of start of path.md",
     "BSCP/04.- XXE",
     "BSCP/03.- Path Traversal",
     "Azure",
