@@ -8,13 +8,17 @@
         "type": "tabs",
         "children": [
           {
-            "id": "e58db98e758b7c46",
+            "id": "ab5525d9c2f5ff9c",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "BSCP/05.- File Upload/000. File Upload.md",
+                "mode": "source",
+                "source": false
+              },
               "icon": "lucide-file",
-              "title": "Nueva pestaña"
+              "title": "000. File Upload"
             }
           }
         ]
@@ -51,7 +55,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "kerber",
+                "query": "",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -169,8 +173,14 @@
       "bases:Crear nueva base": false
     }
   },
-  "active": "a3a3aaea167a2c63",
+  "active": "ab5525d9c2f5ff9c",
   "lastOpenFiles": [
+    "BSCP/05.- File Upload/001. LAB - Remote code execution via web shell upload.md",
+    "BSCP/05.- File Upload/000. File Upload.md",
+    "BSCP/04.- XXE/009. LAB - Exploiting XXE via image file upload.md",
+    "BSCP/04.- XXE/000. XXE.md",
+    "BSCP/05.- File Upload",
+    "BSCP/04.- XXE/008. LAB - Exploiting XInclude to retrieve files.md",
     "Pasted image 20261214215548.png",
     "Imagenes/Pasted image 20261214213338.png",
     "BSCP/000. Vulns por fases.md",
@@ -179,7 +189,6 @@
     "Imagenes/Pasted image 20261214212522.png",
     "Imagenes/Pasted image 20261214211752.png",
     "BSCP/04.- XXE/002. LAB - Exploiting XXE to perform SSRF attacks.md",
-    "BSCP/04.- XXE/000. XXE.md",
     "BSCP/04.- XXE/001. LAB - Exploiting XXE using external entities to retrieve files.md",
     "Imagenes/Pasted image 20261214171118.png",
     "BSCP/04.- XXE/006. LAB - Exploiting blind XXE to retrieve data via error messages.md",
@@ -201,21 +210,16 @@
     "Imagenes/Pasted image 20261210222429.png",
     "BSCP/04.- XXE/005. LAB - Exploiting blind XXE to exfiltrate data using a malicious external DTD.md",
     "BSCP/04.- XXE/004. LAB - Blind XXE with out-of-band interaction via XML parameter entities.md",
-    "Imagenes/Pasted image 20261210222304.png",
     "BSCP/04.- XXE/003. LAB - Blind XXE with out-of-band interaction.md",
-    "BSCP/03.- Path Traversa/005. LAB - File path traversal, validation of start of path.md",
-    "BSCP/03.- Path Traversa/006. LAB - File path traversal, validation of file extension with null byte bypass.md",
-    "BSCP/03.- Path Traversa/000. Path Traversal.md",
+    "BSCP/03.- Path Traversal/005. LAB - File path traversal, validation of start of path.md",
     "BSCP/04.- XXE",
-    "BSCP/03.- Path Traversa/004. LAB - File path traversal, traversal sequences stripped with superfluous URL-decode.md",
-    "BSCP/03.- Path Traversa",
+    "BSCP/03.- Path Traversal",
     "Azure",
     "AZ-900",
     "BSCP/02.- OS Command Injection",
     "BSCP/01.- SQL Injection",
     "BSCP/00.- Information Disclosure",
     "08.- IDRICA",
-    "CEH/00. Introduction",
-    "CEH"
+    "CEH/00. Introduction"
   ]
 }
